@@ -313,7 +313,11 @@ public interface ICache {
         /**
          * Access to enable virtual spawners.
          */
-        VIRTUAL;
+        VIRTUAL,
+        /**
+         * Access to enable spawner type changing.
+         */
+        TYPES;
 
         public int index() {
             return 1 << ordinal();
